@@ -18,11 +18,7 @@ fn main() -> Result<(), String> {
     let _image_context = sdl2::image::init(InitFlag::PNG)?;
 
     let window = video_subsystem
-        .window(
-            "Traffic Intersection Simulation",
-            WINDOW_WIDTH,
-            WINDOW_HEIGHT,
-        )
+        .window("smart-road", WINDOW_WIDTH, WINDOW_HEIGHT)
         .position_centered()
         .build()
         .map_err(|e| e.to_string())?;
