@@ -9,6 +9,12 @@ pub enum Direction {
     West,
 }
 
+#[derive(Debug, Clone, Copy, PartialEq, Hash, Eq)]
+pub enum Lanes {
+    First,
+    Second,
+    Third,
+}
 // Route types
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 pub enum Route {
