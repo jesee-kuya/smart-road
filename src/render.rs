@@ -33,10 +33,10 @@ pub fn render(
 
     // Draw road markings
     canvas.set_draw_color(Color::RGB(255, 255, 255));
-    let horizontal_center = WINDOW_HEIGHT as i32 / 2;
-    for x in (0..WINDOW_WIDTH as i32).step_by(30) {
-        canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
-    }
+    // horizontal solid road marking
+    canvas.fill_rect(Rect::new(0, WINDOW_HEIGHT as i32 / 2, WINDOW_WIDTH, 3))?;
+    // vertical solid road marking
+    canvas.fill_rect(Rect::new(WINDOW_WIDTH as i32 / 2, 0, 3, WINDOW_HEIGHT))?;
     // =============road-lines-b4-intersections===============
 
     // left
@@ -103,12 +103,6 @@ pub fn render(
     let horizontal_center = WINDOW_HEIGHT as i32 / 2 - 70;
     for x in (WINDOW_WIDTH as i32 / 2 + 105..WINDOW_WIDTH as i32).step_by(30) {
         canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
-    }
-
-    // vertical road drawings
-    let vertical_center = WINDOW_WIDTH as i32 / 2;
-    for y in (0..WINDOW_HEIGHT as i32).step_by(30) {
-        canvas.fill_rect(Rect::new(vertical_center, y, 2, 15))?;
     }
 
     //top side vertical road
