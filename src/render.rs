@@ -37,8 +37,113 @@ pub fn render(
     for x in (0..WINDOW_WIDTH as i32).step_by(30) {
         canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
     }
+    // =============road-lines-b4-intersections===============
+
+    // left
+    canvas.fill_rect(Rect::new(
+        WINDOW_WIDTH as i32 / 2 - 105,
+        WINDOW_HEIGHT as i32 / 2 - 105,
+        3,
+        105,
+    ))?;
+    // bottom-line
+    canvas.fill_rect(Rect::new(
+        WINDOW_WIDTH as i32 / 2 - 105,
+        WINDOW_HEIGHT as i32 / 2 + 105,
+        105,
+        3,
+    ))?;
+    // top-line
+    canvas.fill_rect(Rect::new(
+        WINDOW_WIDTH as i32 / 2,
+        WINDOW_HEIGHT as i32 / 2 - 105,
+        105,
+        3,
+    ))?;
+    // right-line
+    canvas.fill_rect(Rect::new(
+        WINDOW_WIDTH as i32 / 2 + 105,
+        WINDOW_HEIGHT as i32 / 2,
+        3,
+        105,
+    ))?;
+    // ==============================================
+
+    //left side horizontal
+    let horizontal_center = WINDOW_HEIGHT as i32 / 2 + 35;
+    for x in (0..WINDOW_WIDTH as i32 / 2 - 105).step_by(30) {
+        canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
+    }
+    let horizontal_center = WINDOW_HEIGHT as i32 / 2 + 70;
+    for x in (0..WINDOW_WIDTH as i32 / 2 - 105).step_by(30) {
+        canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
+    }
+    let horizontal_center = WINDOW_HEIGHT as i32 / 2 - 35;
+    for x in (0..WINDOW_WIDTH as i32 / 2 - 105).step_by(30) {
+        canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
+    }
+    let horizontal_center = WINDOW_HEIGHT as i32 / 2 - 70;
+    for x in (0..WINDOW_WIDTH as i32 / 2 - 105).step_by(30) {
+        canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
+    }
+
+    // right-side horizontal
+    let horizontal_center = WINDOW_HEIGHT as i32 / 2 + 35;
+    for x in (WINDOW_WIDTH as i32 / 2 + 105..WINDOW_WIDTH as i32).step_by(30) {
+        canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
+    }
+    let horizontal_center = WINDOW_HEIGHT as i32 / 2 + 70;
+    for x in (WINDOW_WIDTH as i32 / 2 + 105..WINDOW_WIDTH as i32).step_by(30) {
+        canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
+    }
+    let horizontal_center = WINDOW_HEIGHT as i32 / 2 - 35;
+    for x in (WINDOW_WIDTH as i32 / 2 + 105..WINDOW_WIDTH as i32).step_by(30) {
+        canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
+    }
+    let horizontal_center = WINDOW_HEIGHT as i32 / 2 - 70;
+    for x in (WINDOW_WIDTH as i32 / 2 + 105..WINDOW_WIDTH as i32).step_by(30) {
+        canvas.fill_rect(Rect::new(x, horizontal_center, 15, 2))?;
+    }
+
+    // vertical road drawings
     let vertical_center = WINDOW_WIDTH as i32 / 2;
     for y in (0..WINDOW_HEIGHT as i32).step_by(30) {
+        canvas.fill_rect(Rect::new(vertical_center, y, 2, 15))?;
+    }
+
+    //top side vertical road
+    let vertical_center = WINDOW_WIDTH as i32 / 2 + 35;
+    for y in (0..WINDOW_HEIGHT as i32 / 2 - 105).step_by(30) {
+        canvas.fill_rect(Rect::new(vertical_center, y, 2, 15))?;
+    }
+    let vertical_center = WINDOW_WIDTH as i32 / 2 + 70;
+    for y in (0..WINDOW_HEIGHT as i32 / 2 - 105).step_by(30) {
+        canvas.fill_rect(Rect::new(vertical_center, y, 2, 15))?;
+    }
+    let vertical_center = WINDOW_WIDTH as i32 / 2 - 70;
+    for y in (0..WINDOW_HEIGHT as i32 / 2 - 105).step_by(30) {
+        canvas.fill_rect(Rect::new(vertical_center, y, 2, 15))?;
+    }
+    let vertical_center = WINDOW_WIDTH as i32 / 2 - 35;
+    for y in (0..WINDOW_HEIGHT as i32 / 2 - 105).step_by(30) {
+        canvas.fill_rect(Rect::new(vertical_center, y, 2, 15))?;
+    }
+
+    //bottom side vertical road
+    let vertical_center = WINDOW_WIDTH as i32 / 2 + 35;
+    for y in (WINDOW_HEIGHT as i32 / 2 + 105..WINDOW_HEIGHT as i32).step_by(30) {
+        canvas.fill_rect(Rect::new(vertical_center, y, 2, 15))?;
+    }
+    let vertical_center = WINDOW_WIDTH as i32 / 2 + 70;
+    for y in (WINDOW_HEIGHT as i32 / 2 + 105..WINDOW_HEIGHT as i32).step_by(30) {
+        canvas.fill_rect(Rect::new(vertical_center, y, 2, 15))?;
+    }
+    let vertical_center = WINDOW_WIDTH as i32 / 2 - 70;
+    for y in (WINDOW_HEIGHT as i32 / 2 + 105..WINDOW_HEIGHT as i32).step_by(30) {
+        canvas.fill_rect(Rect::new(vertical_center, y, 2, 15))?;
+    }
+    let vertical_center = WINDOW_WIDTH as i32 / 2 - 35;
+    for y in (WINDOW_HEIGHT as i32 / 2 + 105..WINDOW_HEIGHT as i32).step_by(30) {
         canvas.fill_rect(Rect::new(vertical_center, y, 2, 15))?;
     }
 
@@ -79,4 +184,3 @@ pub fn render(
     canvas.present();
     Ok(())
 }
-
